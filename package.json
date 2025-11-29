@@ -1,0 +1,35 @@
+{
+  "description": "AsyncoCraft — вики и гайды сервера",
+  "homepage": "AsyncoCraft.github.io/wiki/",
+  "license": "CLA",
+  "bugs": {
+    "url": "https://github.com/AsyncoCraft/wiki"
+  },
+  "keywords": [
+    "minecraft",
+    "AsyncoCraft",
+    "asynco",
+    "asynco smp",
+    "asynco minecraft",
+    "vitepress",
+    "smp",
+    "mc.asynco.ru",
+    "OpenSuse",
+    "Simple Voice Chat",
+    "Emotecraft",
+    "AsyncoCraft wiki",
+    "wiki"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AsyncoCraft/wiki"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  }
+}
