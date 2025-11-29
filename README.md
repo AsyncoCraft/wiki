@@ -1,6 +1,6 @@
 <div align="center">
   <p>
-    <img alt="AsyncoCraft" width="256" src="https://i.postimg.cc/ZRdNzLdZ/cube-1.png" />
+    <img alt="AsyncoCraft" width="256" src="https://i.imgur.com/ClGDb1d.png" />
   </p>
 
   # AsyncoCraft Wiki
