@@ -1,0 +1,1 @@
+import{_ as t,c as i,o,ag as n}from"./chunks/framework.D4Vqf8I7.js";const m=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"cla.md","filePath":"cla.md","lastUpdated":null}'),a={name:"cla.md"};function r(s,e,c,l,p,d){return o(),i("div",null,e[0]||(e[0]=[n("",6)]))}const f=t(a,[["render",r]]);export{m as __pageData,f as default};
